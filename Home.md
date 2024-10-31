@@ -172,7 +172,8 @@ Esses são os widgets utilizados para permitir que os elementos visuais da tela 
 Classes/Atributos/Métodos utilizados na tela: 
   
 Classes: 
-- Genero (utilizando o titulo da página) e a classe Livro (utilizando as capas dos livros em destaque);
+- Genero (utilizando o titulo da página);
+- Livro (utilizando as capas dos livros em destaque);
 
 Atributos:
 - CapaLivro, da classe Livro, para representar a capa do livro em destaque na tela.
@@ -261,7 +262,8 @@ Atributos:
 Métodos: 
 - AtualizarImagem(), para representar a imagem do escritor.
 - AtualizarNome(), pra atualizar o nome do escritor.
-- AtualizarNome(), pra atualizar o nome do escritor.
+- AtualizarLivrosEscritos(), pra atualizar o nome do escritor.
+- AtualizarBiografia(), pra atualizar o nome do escritor.
 
 acima estão as classes, atributos e métodos utilizados nessa tela.
 
