@@ -267,6 +267,12 @@ Métodos:
 
 acima estão as classes, atributos e métodos utilizados nessa tela.
 
+### Diagrama de Classe
+
+![image](https://github.com/user-attachments/assets/ceff1128-8cba-4aab-bc1f-fc958a4f9d05)
+
+Foram criadas 4 classes, com atributos representativos de cada tela, com informações versáteis e com várias telas, além de metodos uteis para o funcionamento do Aplicativo.
+
 
 
 
